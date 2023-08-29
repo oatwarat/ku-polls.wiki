@@ -1,0 +1,5 @@
+- Display a list of available polls on the website.
+- Allow registered users to vote and modify their choices during the specified poll duration.
+- Implement a vote counting mechanism that adds the user's vote to the total count.
+- Provide an option for visitors to view the results of each poll.
+- Set an end date for each poll, ensuring that users can only vote within the specified duration.
