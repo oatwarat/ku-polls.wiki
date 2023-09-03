@@ -8,20 +8,20 @@ At the start of each iteration, the project pland and project requirements are r
 
 | Iteration | Features |
 |:---------:|----------|
-|     1     | Display a list of poll questions. |
-|           | Each poll question is linked to a page that displays the question and a list of choices.|
-|           | Visitor can choose a poll question and vote on it. His/her vote is counted toward the total.|
-|           | Visitor can see the total votes for each choice on a poll question after voting.|
-|           | Every poll has a publication date (start date) and is only visible on or after that date.|
-|           | The poll questions and responses are saved in a database.|
-|           | Polls can be added or changed using the admin interface. |
+|     1     | Show a list of questions for surveys.
+|           | Each question leads to a page that shows the question and the options you can pick.|
+|           | People can pick a question and say what they think. Their choice gets added to the total count.|
+|           | After they vote, they can see how many people picked each option.|
+|           | Polls only show up on the website on a specific date, not before.|
+|           | All the questions and answers are stored in a computer file.|
+|           | People in charge can add new polls or change existing ones through a special computer tool. |
 
 ### Milestones
 
 | Iteration | Milestone |
 |:---------:|-----------|
-|     1     | Application displays a list of active polls and allows voting on each poll. |
-|           | Application shows total "votes" for each choice in a poll. The results are persistent across restarts. |
+|     1     | The app shows a list of ongoing surveys, and you can vote on each of them.|
+|           | The app tells you how many people voted for each option in a survey, and this information stays even if you close and reopen the app. |
 
 ## Technology and Tools
 
