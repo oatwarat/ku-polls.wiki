@@ -13,6 +13,6 @@ Develop a Django web application for KU Polls, enabling users to browse and enga
 2. The application exhibits the cumulative "vote" count for every option within a poll, ensuring that the results persist even after the application is restarted.
 
 ## Acceptance Criteria
-All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/Savetang19/projects/2/views/2).
+All tasks were recorded on the [Project Board for Iteration 1](https://github.com/users/oatwarat/projects/1/views/1).
 1. Has at least two interesting questions
 2. Display all the questions
