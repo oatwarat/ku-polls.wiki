@@ -11,8 +11,9 @@ The objective of this iteration is to improve the navigation and page layout, ad
 7. Each visitor is limited to one vote per question.
 
 ## Milestone
-1. The application exhibits a roster of ongoing polls and facilitates voting for each of them.
-2. The application exhibits the cumulative "vote" count for every option within a poll, ensuring that the results persist even after the application is restarted.
+1. Design the user interface and user experience for the web application and integrate it into the project.
+2. Conduct a thorough review of the project's source code, addressing issues, and ensuring compliance with style guides and standards. Document the code review process.
+3. Complete the second iteration, resulting in a deployable application.
 
 ## Acceptance Criteria
 All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/oatwarat/projects/1/views/6?filterQuery=iteration%3A2).
