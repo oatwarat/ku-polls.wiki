@@ -1,1 +1,1 @@
-(https://github.com/oatwarat/ku-polls/blob/main/static/polls/images/domain%20model.png?raw=true)
+https://github.com/oatwarat/ku-polls/blob/main/static/polls/images/domain%20model.png?raw=true
