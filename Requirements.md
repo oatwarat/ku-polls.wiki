@@ -3,3 +3,4 @@
 - Implement a vote counting mechanism that adds the user's vote to the total count.
 - Provide an option for visitors to view the results of each poll.
 - Set an end date for each poll, ensuring that users can only vote within the specified duration.
+- User can be submitting the form only one answer per question.
