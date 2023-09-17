@@ -1,25 +1,26 @@
 ## Goal
-The objective of this iteration is to improve the navigation and page layout, add an end date for a poll, and add some useful methods so that views can query a poll using methods instead of testing attributes directly. Another objective is to externalize configuration data for security and portability. 
+The goal of Iteration 3 is to enhance the web application by introducing user authentication and refining the voting process. Additionally, the iteration aims to improve user interface elements, implement visual feedback for voting, and provide clear login/logout options. This iteration will bring the project closer to a deployable state with enhanced functionality.
 
 ## Features
-1. The poll's question can specify an end date; if there is no end date, voting is open anytime.
-2. It can be determined whether voting is available or if the poll is published.
-3. An error is raised if voting is not allowed.
-4. When someone goes to the base URL of the website, the visitor's browser should display the actual poll's URL.
-5. Visitors can view results without voting.
-6. Visitors can return to the list of polls without voting, even on the results page.
-7. Each visitor is limited to one vote per question.
+1. Visitors must authenticate (login) to submit a vote or change their vote(s).
+2. Authenticated users are limited to one vote per poll.
+3. Users can change their vote on a poll during the voting period, and the new vote replaces the old one.
+4. If a user selects a poll they have already voted on, the list of choices shows which choice they previously selected (e.g., a pre-selected radio button).
+5. Upon submitting a vote, provide visual confirmation with a message on the results page, such as "Your vote for [choice] has been saved."
+6. Implement user login and logout functionality.
+7. Ensure a consistent location for "Login" and "Logout" links on most or all web pages, following good UI design principles.
 
 ## Milestone
-1. Design the user interface and user experience for the web application and integrate it into the project.
-2. Conduct a thorough review of the project's source code, addressing issues, and ensuring compliance with style guides and standards. Document the code review process.
-3. Complete the second iteration, resulting in a deployable application.
+Completion of Iteration 3, resulting in an improved web application with user authentication and voting features, a user-friendly login/logout system, and optional event logging.
 
 ## Acceptance Criteria
 All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/oatwarat/projects/1/views/8).
-1. Visitors are not allowed to vote after the end date of the poll.
-2. Ensure good navigation between pages for a seamless user experience.
-3. Create an aesthetically pleasing appearance for the voting results page.
-4. Visitors can access the poll results at any time.
-5. All unit tests should pass to maintain code quality.
-6. Follow coding standards and document the code for clarity and maintainability.
+1. Users must be authenticated (logged in) to submit a vote or change their vote(s).
+2. Authenticated users can only cast one vote per poll.
+3. Users can change their vote on a poll during the voting period, and the new vote replaces the old one.
+4. When a user selects a poll they've already voted on, their previous choice is displayed (e.g., a pre-selected radio button).
+5. Upon submitting a vote, users receive visual confirmation with a message on the results page, such as "Your vote for [choice] has been saved."
+6. The web application includes a user-friendly login and logout system.
+7. "Login" and "Logout" links appear consistently on most or all web pages, following UI design best practices.
+8. The application maintains the ability for anyone to view the list of polls and poll results.
+9. (Optional) Important events like login, logout, failed login attempts, and vote submissions are logged as specified.
