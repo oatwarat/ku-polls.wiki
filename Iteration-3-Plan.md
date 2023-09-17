@@ -16,7 +16,7 @@ The objective of this iteration is to improve the navigation and page layout, ad
 3. Complete the second iteration, resulting in a deployable application.
 
 ## Acceptance Criteria
-All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/oatwarat/projects/1/views/6?filterQuery=iteration%3A2).
+All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/oatwarat/projects/1/views/8).
 1. Visitors are not allowed to vote after the end date of the poll.
 2. Ensure good navigation between pages for a seamless user experience.
 3. Create an aesthetically pleasing appearance for the voting results page.
