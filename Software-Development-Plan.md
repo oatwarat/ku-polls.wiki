@@ -23,6 +23,12 @@ At the start of each iteration, the project pland and project requirements are r
 |           | Automated running of unit tests is implemented.|
 |           | Code coverage is measured to assess the extent of unit test coverage.|
 |           | The formatting of poll detail and poll results pages is improved, with content arranged in columns for better layout.|
+|     3     | Voting necessitates user authentication (login).|
+|           | Unauthenticated individuals are ineligible to vote, with a link to the login page on the poll detail page.|
+|           | Each user is restricted to a single vote per poll question.|
+|           | Users have the ability to revise their previous vote while a poll is open.|
+|           | Instructions for application installation and execution should be supplied|
+
 
 ### Milestones
 
@@ -33,6 +39,9 @@ At the start of each iteration, the project pland and project requirements are r
 |     2     | Users can effortlessly return to the polls list from any page without relying on the browser's "Back" button.|
 |           | The end date of a poll is enforced.|
 |           | When a user enters the URL of an unpublished poll, they are automatically redirected to the polls list page. |
+|     3     | Users can now login and logout.|
+|           | Users cannot vote if they are not logged-in.|
+|           | Users can change his or her vote.|
 
 
 ## Technology and Tools
