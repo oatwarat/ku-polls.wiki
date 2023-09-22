@@ -1,26 +1,16 @@
 ## Goal
-The goal of Iteration 3 is to enhance the web application by introducing user authentication and refining the voting process. Additionally, the iteration aims to improve user interface elements, implement visual feedback for voting, and provide clear login/logout options. This iteration will bring the project closer to a deployable state with enhanced functionality.
+The aim of this phase is to develop an application that can be readily installed and operated by external users. Following the third iteration, KU Polls possesses practical features, despite not having fully realized all the objectives set forth in the Vision Statement.
 
 ## Features
-1. Visitors must authenticate (login) to submit a vote or change their vote(s).
-2. Authenticated users are limited to one vote per poll.
-3. Users can change their vote on a poll during the voting period, and the new vote replaces the old one.
-4. If a user selects a poll they have already voted on, the list of choices shows which choice they previously selected (e.g., a pre-selected radio button).
-5. Upon submitting a vote, provide visual confirmation with a message on the results page, such as "Your vote for [choice] has been saved."
-6. Implement user login and logout functionality.
-7. Ensure a consistent location for "Login" and "Logout" links on most or all web pages, following good UI design principles.
+1. Incorporating a new feature into the app.
+2. Reviewing and refining the existing poll questions.
+3. Crafting an Installation.md file in Markdown format.
+4. Conducting thorough testing of the provided installation instructions.
+5. Successfully concluding and wrapping up Iteration 4.
 
 ## Milestone
-Completion of Iteration 3, resulting in an improved web application with user authentication and voting features, a user-friendly login/logout system, and optional event logging.
+In Iteration 4, we're introducing a new feature, reviewing and improving poll questions, creating an Installation.md file in Markdown format, rigorously testing the installation instructions, and ultimately bringing this iteration to a successful close.
 
 ## Acceptance Criteria
 All tasks were recorded on the [Project Board for Iteration 4](https://github.com/users/oatwarat/projects/1/views/9).
-1. Users must be authenticated (logged in) to submit a vote or change their vote(s).
-2. Authenticated users can only cast one vote per poll.
-3. Users can change their vote on a poll during the voting period, and the new vote replaces the old one.
-4. When a user selects a poll they've already voted on, their previous choice is displayed (e.g., a pre-selected radio button).
-5. Upon submitting a vote, users receive visual confirmation with a message on the results page, such as "Your vote for [choice] has been saved."
-6. The web application includes a user-friendly login and logout system.
-7. "Login" and "Logout" links appear consistently on most or all web pages, following UI design best practices.
-8. The application maintains the ability for anyone to view the list of polls and poll results.
-9. (Optional) Important events like login, logout, failed login attempts, and vote submissions are logged as specified.
+The installer has the capability to regenerate the database and polls using a variety of databases. It is designed to operate seamlessly within a virtual environment. The codebase adheres to high standards of cleanliness and organization.
