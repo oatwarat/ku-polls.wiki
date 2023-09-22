@@ -13,4 +13,6 @@ In Iteration 4, we're introducing a new feature, reviewing and improving poll qu
 
 ## Acceptance Criteria
 All tasks were recorded on the [Project Board for Iteration 4](https://github.com/users/oatwarat/projects/1/views/9).
+
+
 The installer has the capability to regenerate the database and polls using a variety of databases. It is designed to operate seamlessly within a virtual environment. The codebase adheres to high standards of cleanliness and organization.
