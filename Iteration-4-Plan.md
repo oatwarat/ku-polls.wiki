@@ -14,7 +14,7 @@ The goal of Iteration 3 is to enhance the web application by introducing user au
 Completion of Iteration 3, resulting in an improved web application with user authentication and voting features, a user-friendly login/logout system, and optional event logging.
 
 ## Acceptance Criteria
-All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/oatwarat/projects/1/views/8).
+All tasks were recorded on the [Project Board for Iteration 4](https://github.com/users/oatwarat/projects/1/views/9).
 1. Users must be authenticated (logged in) to submit a vote or change their vote(s).
 2. Authenticated users can only cast one vote per poll.
 3. Users can change their vote on a poll during the voting period, and the new vote replaces the old one.
