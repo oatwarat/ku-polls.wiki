@@ -27,7 +27,9 @@ At the start of each iteration, the project pland and project requirements are r
 |           | Unauthenticated individuals are ineligible to vote, with a link to the login page on the poll detail page.|
 |           | Each user is restricted to a single vote per poll question.|
 |           | Users have the ability to revise their previous vote while a poll is open.|
-|           | Instructions for application installation and execution should be supplied|
+|           | Instructions for application installation and execution should be supplied.|
+|    4      | Displays all published polls, not just newest polls.|
+|           | Polls are sorted by date, from newest to oldest.|
 
 
 ### Milestones
@@ -42,6 +44,8 @@ At the start of each iteration, the project pland and project requirements are r
 |     3     | Users can now login and logout.|
 |           | Users cannot vote if they are not logged-in.|
 |           | Users can change his or her vote.|
+|     4     | Review and revise the poll questions.|
+|           | Create a Markdown file Installation.md.|
 
 
 ## Technology and Tools
